@@ -175,3 +175,12 @@ Ready to discuss your next big project or digital transformation initiative?
 <p align="center">
   <em>Let's build something extraordinary together.</em>
 </p>
+
+---
+
+## 📌 Currently Working On
+
+- 🤖 Building **AI automation & digital products** at **Shahed IT**
+- 🌐 Website: **[shahed.com.bd](https://shahed.com.bd)**
+
+
