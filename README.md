@@ -190,3 +190,8 @@ Ready to discuss your next big project or digital transformation initiative?
 ## 💡 Fun Fact
 
 I automate everything I can — from customer support to community moderation. 🤖
+
+## 🤝 Collaboration
+
+Open to collaborating on web development and digital product projects through Shahed IT — get in touch via [shahed.com.bd](https://shahed.com.bd) to discuss your idea.
+
