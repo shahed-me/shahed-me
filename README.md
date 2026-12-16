@@ -184,3 +184,9 @@ Ready to discuss your next big project or digital transformation initiative?
 - 🌐 Website: **[shahed.com.bd](https://shahed.com.bd)**
 
 
+
+---
+
+## 💡 Fun Fact
+
+I automate everything I can — from customer support to community moderation. 🤖
